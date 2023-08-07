@@ -4,43 +4,43 @@ The network topology of our FMS implementation is pretty much exactly the same a
 flowchart TB
     subgraph FMS[Field Management System]
         subgraph FCC[Field Control Cabinet]
-        A[Field Switch]===B[Field Router]
-        A===C[Field PLC]
-        A===D[Field Access Point]
-        A===G[Field Server]
-        C===E[Field Stack Light]
-        C===F[Field E-Stop]
+        A(Field Switch)===B(Field Router)
+        A===C(Field PLC)
+        A===D(Field Access Point)
+        A===G(Field Server)
+        C===E(Field Stack Light)
+        C===F(Field E-Stop)
         end
         subgraph RED_SCC[Red Station Control Cabinet]
-        H[Red SCC Switch]===I[Red Remote I/O]
-        H===P[Red Driver Station 1]
-        H===Q[Red Driver Station 2]
-        H===R[Red Driver Station 3]
-        I===J[Red Stack Light 1]
-        I===K[Red Stack Light 2]
-        I===L[Red Stack Light 3]
-        I===M[Red E-Stop 1]
-        I===N[Red E-Stop 2]
-        I===O[Red E-Stop 3]
+        H(Red SCC Switch)===I(Red Remote I/O)
+        H===P(Red Driver Station 1)
+        H===Q(Red Driver Station 2)
+        H===R(Red Driver Station 3)
+        I===J(Red Stack Light 1)
+        I===K(Red Stack Light 2)
+        I===L(Red Stack Light 3)
+        I===M(Red E-Stop 1)
+        I===N(Red E-Stop 2)
+        I===O(Red E-Stop 3)
         end
         subgraph BLUE_SCC[Blue Station Control Cabinet]
-        S[Blue SCC Switch]===T[Blue Remote I/O]
-        S===U[Blue Driver Station 1]
-        S===V[Blue Driver Station 2]
-        S===W[Blue Driver Station 3]
-        T===X[Blue Stack Light 1]
-        T===Y[Blue Stack Light 2]
-        T===Z[Blue Stack Light 3]
-        T===AA[Blue E-Stop 1]
-        T===AB[Blue E-Stop 2]
-        T===AC[Blue E-Stop 3]
+        S(Blue SCC Switch)===T(Blue Remote I/O)
+        S===U(Blue Driver Station 1)
+        S===V(Blue Driver Station 2)
+        S===W(Blue Driver Station 3)
+        T===X(Blue Stack Light 1)
+        T===Y(Blue Stack Light 2)
+        T===Z(Blue Stack Light 3)
+        T===AA(Blue E-Stop 1)
+        T===AB(Blue E-Stop 2)
+        T===AC(Blue E-Stop 3)
         end
        A===H
        A===S
     end
 
-    %% Colors %%
-    classDef gray fill:#333
+    %% FMS Styles %%
+    style FMS fill:#d3d3d3,stroke:#333,stroke-width:4px,color:#333
 
     %% FCC Styles %%
     style FCC fill:#bcf5bc,stroke:#333,stroke-width:4px,color:#333
