@@ -2,6 +2,6 @@ This wiki contains all of the documentation on how the hardware and software of 
 
 ## Table of Contents
 ### Hardware
-* [Field Network Topology](Field-Network-Topology)
 * [Field Network Setup](Field-Network-Setup)
+* [Field Network Topology](Field-Network-Topology)
 ### Software
