@@ -2,7 +2,7 @@ The network topology of our FMS implementation is pretty much exactly the same a
 
 ```mermaid
 flowchart TB
-    subgraph Field Management System
+    subgraph FMS[Field Management System]
         subgraph FCC[Field Control Cabinet]
         A[Field Switch]===B[Field Router]
         A===C[Field PLC]
@@ -39,40 +39,42 @@ flowchart TB
        A===S
     end
 
-    %% FCC Styles %%
-    style FCC fill:#33ff99,stroke:#333,stroke-width:4px
-    linkStyle 0 stroke:#55f4d0
-    linkStyle 1 stroke:#55f4d0
-    linkStyle 2 stroke:#55f4d0
-    linkStyle 3 stroke:#55f4d0
-    linkStyle 4 stroke:#f5df7c
-    linkStyle 5 stroke:#f5df7c
-    linkStyle 26 stroke:#55f4d0
-    linkStyle 27 stroke:#55f4d0
+    %% Colors %%
+    classDef gray fill:#333
 
+    %% FCC Styles %%
+    style FCC fill:#bcf5bc,stroke:#333,stroke-width:4px,color:#333
+    linkStyle 0 stroke:#0aa582
+    linkStyle 1 stroke:#0aa582
+    linkStyle 2 stroke:#0aa582
+    linkStyle 3 stroke:#0aa582
+    linkStyle 4 stroke:#f0ce35
+    linkStyle 5 stroke:#f0ce35
+    linkStyle 26 stroke:#0aa582
+    linkStyle 27 stroke:#0aa582
     %% Red SCC Styles %%
-    style RED_SCC fill:#ff3333,stroke:#333,stroke-width:4px
-    linkStyle 6 stroke:#55f4d0
-    linkStyle 7 stroke:#55f4d0
-    linkStyle 8 stroke:#55f4d0
-    linkStyle 9 stroke:#55f4d0
-    linkStyle 10 stroke:#f5df7c
-    linkStyle 11 stroke:#f5df7c
-    linkStyle 12 stroke:#f5df7c
-    linkStyle 13 stroke:#f5df7c
-    linkStyle 14 stroke:#f5df7c
-    linkStyle 15 stroke:#f5df7c
+    style RED_SCC fill:#ff9a9a,stroke:#333,stroke-width:4px,color:#333
+    linkStyle 6 stroke:#0aa582
+    linkStyle 7 stroke:#0aa582
+    linkStyle 8 stroke:#0aa582
+    linkStyle 9 stroke:#0aa582
+    linkStyle 10 stroke:#f0ce35
+    linkStyle 11 stroke:#f0ce35
+    linkStyle 12 stroke:#f0ce35
+    linkStyle 13 stroke:#f0ce35
+    linkStyle 14 stroke:#f0ce35
+    linkStyle 15 stroke:#f0ce35
 
     %% Blue SCC Styles %%
-    style BLUE_SCC fill:#3399ff,stroke:#333,stroke-width:4px
-    linkStyle 16 stroke:#55f4d0
-    linkStyle 17 stroke:#55f4d0
-    linkStyle 18 stroke:#55f4d0
-    linkStyle 19 stroke:#55f4d0
-    linkStyle 20 stroke:#f5df7c
-    linkStyle 21 stroke:#f5df7c
-    linkStyle 22 stroke:#f5df7c
-    linkStyle 23 stroke:#f5df7c
-    linkStyle 24 stroke:#f5df7c
-    linkStyle 25 stroke:#f5df7c
+    style BLUE_SCC fill:#add8e6,stroke:#333,stroke-width:4px,color:#333
+    linkStyle 16 stroke:#0aa582
+    linkStyle 17 stroke:#0aa582
+    linkStyle 18 stroke:#0aa582
+    linkStyle 19 stroke:#0aa582
+    linkStyle 20 stroke:#f0ce35
+    linkStyle 21 stroke:#f0ce35
+    linkStyle 22 stroke:#f0ce35
+    linkStyle 23 stroke:#f0ce35
+    linkStyle 24 stroke:#f0ce35
+    linkStyle 25 stroke:#f0ce35
 ```
