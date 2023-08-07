@@ -38,4 +38,7 @@ flowchart TB
        A-->H
        A-->S
     end
+    style FCC fill:#33ff99,stroke:#333,stroke-width:4px
+    style RED_SCC fill:#ff3333,stroke:#333,stroke-width:4px
+    style BLUE_SCC fill:#3399ff,stroke:#333,stroke-width:4px
 ```
